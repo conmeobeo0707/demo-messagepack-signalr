@@ -1,0 +1,10 @@
+[Aa]pp_Data/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
