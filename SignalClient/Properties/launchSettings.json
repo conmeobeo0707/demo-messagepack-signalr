@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "SignalClient": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:57018;http://localhost:57019"
+    }
+  }
+}

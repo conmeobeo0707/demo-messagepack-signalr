@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F0028A-01CA-4260-96EF-C28E695DF292}|SignalClient\\SignalClient.csproj|d:\\sourcecode\\prn222\\demosignalrwithmessagepack\\signalclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F0028A-01CA-4260-96EF-C28E695DF292}|SignalClient\\SignalClient.csproj|solutionrelative:signalclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B504F572-A2D4-464E-B2C4-32D53D086C76}|SignalRServer\\SignalRServer.csproj|d:\\sourcecode\\prn222\\demosignalrwithmessagepack\\signalrserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B504F572-A2D4-464E-B2C4-32D53D086C76}|SignalRServer\\SignalRServer.csproj|solutionrelative:signalrserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B504F572-A2D4-464E-B2C4-32D53D086C76}|SignalRServer\\SignalRServer.csproj|d:\\sourcecode\\prn222\\demosignalrwithmessagepack\\signalrserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B504F572-A2D4-464E-B2C4-32D53D086C76}|SignalRServer\\SignalRServer.csproj|solutionrelative:signalrserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B504F572-A2D4-464E-B2C4-32D53D086C76}|SignalRServer\\SignalRServer.csproj|d:\\sourcecode\\prn222\\demosignalrwithmessagepack\\signalrserver\\model\\payload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B504F572-A2D4-464E-B2C4-32D53D086C76}|SignalRServer\\SignalRServer.csproj|solutionrelative:signalrserver\\model\\payload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F0028A-01CA-4260-96EF-C28E695DF292}|SignalClient\\SignalClient.csproj|d:\\sourcecode\\prn222\\demosignalrwithmessagepack\\signalclient\\model\\payload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F0028A-01CA-4260-96EF-C28E695DF292}|SignalClient\\SignalClient.csproj|solutionrelative:signalclient\\model\\payload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F0028A-01CA-4260-96EF-C28E695DF292}|SignalClient\\SignalClient.csproj|d:\\sourcecode\\prn222\\demosignalrwithmessagepack\\signalclient\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6F0028A-01CA-4260-96EF-C28E695DF292}|SignalClient\\SignalClient.csproj|solutionrelative:signalclient\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B504F572-A2D4-464E-B2C4-32D53D086C76}|SignalRServer\\SignalRServer.csproj|d:\\sourcecode\\prn222\\demosignalrwithmessagepack\\signalrserver\\signalrserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B504F572-A2D4-464E-B2C4-32D53D086C76}|SignalRServer\\SignalRServer.csproj|solutionrelative:signalrserver\\signalrserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalRServer\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SignalRServer\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalRServer\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SignalRServer\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T10:57:29.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalClient\\Program.cs",
+              "RelativeDocumentMoniker": "SignalClient\\Program.cs",
+              "ToolTip": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalClient\\Program.cs*",
+              "RelativeToolTip": "SignalClient\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T10:05:15.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalClient\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SignalClient\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalClient\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SignalClient\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T11:04:30.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Payload.cs",
+              "DocumentMoniker": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalClient\\Model\\Payload.cs",
+              "RelativeDocumentMoniker": "SignalClient\\Model\\Payload.cs",
+              "ToolTip": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalClient\\Model\\Payload.cs",
+              "RelativeToolTip": "SignalClient\\Model\\Payload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T10:20:03.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Payload.cs",
+              "DocumentMoniker": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalRServer\\Model\\Payload.cs",
+              "RelativeDocumentMoniker": "SignalRServer\\Model\\Payload.cs",
+              "ToolTip": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalRServer\\Model\\Payload.cs",
+              "RelativeToolTip": "SignalRServer\\Model\\Payload.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T10:19:15.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignalRServer.csproj",
+              "DocumentMoniker": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalRServer\\SignalRServer.csproj",
+              "RelativeDocumentMoniker": "SignalRServer\\SignalRServer.csproj",
+              "ToolTip": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalRServer\\SignalRServer.csproj",
+              "RelativeToolTip": "SignalRServer\\SignalRServer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-17T10:03:05.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalRServer\\Program.cs",
+              "RelativeDocumentMoniker": "SignalRServer\\Program.cs",
+              "ToolTip": "D:\\SourceCode\\PRN222\\DemoSignalRWithMessagePack\\SignalRServer\\Program.cs",
+              "RelativeToolTip": "SignalRServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T09:55:50.618Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

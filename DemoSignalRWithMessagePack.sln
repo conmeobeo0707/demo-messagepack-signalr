@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalRServer", "SignalRServer\SignalRServer.csproj", "{B504F572-A2D4-464E-B2C4-32D53D086C76}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalClient", "SignalClient\SignalClient.csproj", "{B6F0028A-01CA-4260-96EF-C28E695DF292}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B504F572-A2D4-464E-B2C4-32D53D086C76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B504F572-A2D4-464E-B2C4-32D53D086C76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B504F572-A2D4-464E-B2C4-32D53D086C76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B504F572-A2D4-464E-B2C4-32D53D086C76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6F0028A-01CA-4260-96EF-C28E695DF292}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6F0028A-01CA-4260-96EF-C28E695DF292}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6F0028A-01CA-4260-96EF-C28E695DF292}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6F0028A-01CA-4260-96EF-C28E695DF292}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7CF82401-CDAB-4332-9CB4-898AB2DAAA16}
+	EndGlobalSection
+EndGlobal

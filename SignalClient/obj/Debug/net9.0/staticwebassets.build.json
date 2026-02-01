@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Ji+NRI8FIFdgGdJPZ9TtnPUg8Mk94DA5jUqgYTiqzhg=",
+  "Source": "SignalClient",
+  "BasePath": "_content/SignalClient",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
